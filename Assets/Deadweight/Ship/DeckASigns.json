@@ -1,0 +1,571 @@
+{
+ "size": 2048,
+ "signs": [
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "HYPERSLEEP",
+     ""
+    ]
+   ],
+   "code": "A-01",
+   "x": 0,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "LOCKERS",
+     ""
+    ]
+   ],
+   "code": "A-02",
+   "x": 512,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     ""
+    ]
+   ],
+   "code": "A-03",
+   "x": 1024,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "SHOWERS",
+     ""
+    ]
+   ],
+   "code": "A-04",
+   "x": 1536,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "DISSECTION",
+     ""
+    ]
+   ],
+   "code": "A-05",
+   "x": 0,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "GALLEY",
+     ""
+    ]
+   ],
+   "code": "A-06",
+   "x": 512,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "FREIGHT LIFT",
+     ""
+    ]
+   ],
+   "code": "A-07",
+   "x": 1024,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "SPECIMENS",
+     ""
+    ]
+   ],
+   "code": "A-08",
+   "x": 1536,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#6fcf8a",
+   "items": [
+    [
+     "MESS HALL",
+     ""
+    ]
+   ],
+   "code": "A-09",
+   "x": 0,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "QUARANTINE",
+     ""
+    ]
+   ],
+   "code": "A-10",
+   "x": 512,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     ""
+    ]
+   ],
+   "code": "A-11",
+   "x": 1024,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "CABIN 1",
+     ""
+    ]
+   ],
+   "code": "A-12",
+   "x": 1536,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "CABIN 2",
+     ""
+    ]
+   ],
+   "code": "A-13",
+   "x": 0,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#e05a4a",
+   "items": [
+    [
+     "MEDBAY",
+     ""
+    ]
+   ],
+   "code": "A-14",
+   "x": 512,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "CABIN 3",
+     ""
+    ]
+   ],
+   "code": "A-15",
+   "x": 1024,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "CABIN 4",
+     ""
+    ]
+   ],
+   "code": "A-16",
+   "x": 1536,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "MAINT. LADDER",
+     ""
+    ]
+   ],
+   "code": "A-17",
+   "x": 0,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     ""
+    ]
+   ],
+   "code": "A-18",
+   "x": 512,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#6fcf8a",
+   "items": [
+    [
+     "LOUNGE",
+     ""
+    ]
+   ],
+   "code": "A-19",
+   "x": 1024,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "COMMS",
+     ""
+    ]
+   ],
+   "code": "A-20",
+   "x": 1536,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "HYPERSLEEP",
+     "left"
+    ],
+    [
+     "LOCKERS",
+     "right"
+    ],
+    [
+     "STAIRS",
+     "right"
+    ]
+   ],
+   "code": "",
+   "x": 0,
+   "y": 850,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "AIRLOCK",
+     "ahead"
+    ]
+   ],
+   "code": "",
+   "x": 1024,
+   "y": 850,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "SCIENCE",
+     "right"
+    ],
+    [
+     "LIFT",
+     "left"
+    ],
+    [
+     "MESS HALL",
+     "left"
+    ]
+   ],
+   "code": "",
+   "x": 0,
+   "y": 1020,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     "left"
+    ],
+    [
+     "LOCKERS",
+     "left"
+    ],
+    [
+     "HYPERSLEEP",
+     "right"
+    ]
+   ],
+   "code": "",
+   "x": 1024,
+   "y": 1020,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     "right"
+    ],
+    [
+     "CABINS",
+     "left"
+    ],
+    [
+     "MEDBAY",
+     "right"
+    ]
+   ],
+   "code": "",
+   "x": 0,
+   "y": 1190,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "MESS HALL",
+     "right"
+    ],
+    [
+     "LIFT",
+     "right"
+    ],
+    [
+     "SCIENCE",
+     "left"
+    ]
+   ],
+   "code": "",
+   "x": 1024,
+   "y": 1190,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     "right"
+    ],
+    [
+     "LOUNGE",
+     "left"
+    ],
+    [
+     "BRIDGE",
+     "ahead"
+    ]
+   ],
+   "code": "",
+   "x": 0,
+   "y": 1360,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "hanging",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "MEDBAY",
+     "left"
+    ],
+    [
+     "CABINS",
+     "right"
+    ],
+    [
+     "STAIRS",
+     "left"
+    ]
+   ],
+   "code": "",
+   "x": 1024,
+   "y": 1360,
+   "width": 1024,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "TUBE 01",
+     ""
+    ]
+   ],
+   "code": "SC-01",
+   "x": 0,
+   "y": 1530,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "TUBE 02",
+     ""
+    ]
+   ],
+   "code": "SC-02",
+   "x": 512,
+   "y": 1530,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "TUBE 03",
+     ""
+    ]
+   ],
+   "code": "SC-03",
+   "x": 1024,
+   "y": 1530,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "TUBE 04",
+     ""
+    ]
+   ],
+   "code": "SC-04",
+   "x": 1536,
+   "y": 1530,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "TUBE 05",
+     ""
+    ]
+   ],
+   "code": "SC-05",
+   "x": 0,
+   "y": 1700,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "TUBE 06",
+     ""
+    ]
+   ],
+   "code": "SC-06",
+   "x": 512,
+   "y": 1700,
+   "width": 512,
+   "height": 170
+  }
+ ]
+}

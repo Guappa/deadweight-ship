@@ -1,0 +1,455 @@
+{
+ "size": 2048,
+ "signs": [
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "PLANT ROOM",
+     ""
+    ]
+   ],
+   "code": "B-01",
+   "x": 0,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO AIRLOCK",
+     ""
+    ]
+   ],
+   "code": "B-02",
+   "x": 512,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "PLANT ROOM",
+     ""
+    ]
+   ],
+   "code": "B-03",
+   "x": 1024,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "LAUNDRY",
+     ""
+    ]
+   ],
+   "code": "B-04",
+   "x": 1536,
+   "y": 0,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "PLANT ROOM",
+     ""
+    ]
+   ],
+   "code": "B-05",
+   "x": 0,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     ""
+    ]
+   ],
+   "code": "B-06",
+   "x": 512,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "PLANT ROOM",
+     ""
+    ]
+   ],
+   "code": "B-07",
+   "x": 1024,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "WATER RECLAIM",
+     ""
+    ]
+   ],
+   "code": "B-08",
+   "x": 1536,
+   "y": 170,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "PLANT ROOM",
+     ""
+    ]
+   ],
+   "code": "B-09",
+   "x": 0,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO HOLD",
+     ""
+    ]
+   ],
+   "code": "B-10",
+   "x": 512,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "FREIGHT LIFT",
+     ""
+    ]
+   ],
+   "code": "B-11",
+   "x": 1024,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO HOLD",
+     ""
+    ]
+   ],
+   "code": "B-12",
+   "x": 1536,
+   "y": 340,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO STORES",
+     ""
+    ]
+   ],
+   "code": "B-13",
+   "x": 0,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO HOLD",
+     ""
+    ]
+   ],
+   "code": "B-14",
+   "x": 512,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     ""
+    ]
+   ],
+   "code": "B-15",
+   "x": 1024,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO HOLD",
+     ""
+    ]
+   ],
+   "code": "B-16",
+   "x": 1536,
+   "y": 510,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "VENT JUNCTION",
+     ""
+    ]
+   ],
+   "code": "B-17",
+   "x": 0,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "FREEZER",
+     ""
+    ]
+   ],
+   "code": "B-18",
+   "x": 512,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "MAINT. LADDER",
+     ""
+    ]
+   ],
+   "code": "B-19",
+   "x": 1024,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "STAIRS",
+     ""
+    ]
+   ],
+   "code": "B-20",
+   "x": 1536,
+   "y": 680,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#4fd6c8",
+   "items": [
+    [
+     "SERVERS",
+     ""
+    ]
+   ],
+   "code": "B-21",
+   "x": 0,
+   "y": 850,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#d8a040",
+   "items": [
+    [
+     "SPARES",
+     ""
+    ]
+   ],
+   "code": "B-22",
+   "x": 512,
+   "y": 850,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "SHUTTLE BAY",
+     ""
+    ]
+   ],
+   "code": "B-23",
+   "x": 1024,
+   "y": 850,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO HOLD",
+     ""
+    ]
+   ],
+   "code": "C-01",
+   "x": 1536,
+   "y": 850,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#6fcf8a",
+   "items": [
+    [
+     "O2 GARDEN",
+     ""
+    ]
+   ],
+   "code": "C-02",
+   "x": 0,
+   "y": 1020,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "FREIGHT LIFT",
+     ""
+    ]
+   ],
+   "code": "C-03",
+   "x": 512,
+   "y": 1020,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#e05a4a",
+   "items": [
+    [
+     "REACTOR",
+     ""
+    ]
+   ],
+   "code": "C-04",
+   "x": 1024,
+   "y": 1020,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "CARGO HOLD",
+     ""
+    ]
+   ],
+   "code": "C-05",
+   "x": 1536,
+   "y": 1020,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#8ab8ff",
+   "items": [
+    [
+     "FORWARD ACCESS",
+     ""
+    ]
+   ],
+   "code": "C-06",
+   "x": 0,
+   "y": 1190,
+   "width": 512,
+   "height": 170
+  },
+  {
+   "kind": "blade",
+   "accent": "#e05a4a",
+   "items": [
+    [
+     "REACTOR",
+     ""
+    ]
+   ],
+   "code": "C-07",
+   "x": 512,
+   "y": 1190,
+   "width": 512,
+   "height": 170
+  }
+ ]
+}

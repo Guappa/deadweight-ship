@@ -1,0 +1,16 @@
+* text=auto
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.blend binary
+*.glb binary
+*.bin binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.unitypackage binary

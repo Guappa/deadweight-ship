@@ -1,0 +1,1050 @@
+{
+ "spaces": [
+  {
+   "name": "Hypersleep",
+   "parts": [
+    "Hypersleep_Structure",
+    "Hypersleep_Detail",
+    "Hypersleep_Glass"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    4.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    12.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Showers",
+   "parts": [
+    "Showers_Structure",
+    "Showers_Detail",
+    "Showers_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    13.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    20.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Galley",
+   "parts": [
+    "Galley_Structure",
+    "Galley_Detail",
+    "Galley_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    21.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    26.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "MessHall",
+   "parts": [
+    "MessHall_Structure",
+    "MessHall_Detail",
+    "MessHall_Glass",
+    "MessHall_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    36.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    3.1500000000000004,
+    50.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "CabinA",
+   "parts": [
+    "CabinA_Structure",
+    "CabinA_Detail",
+    "CabinA_Glass",
+    "CabinA_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    51.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    54.15
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "CabinB",
+   "parts": [
+    "CabinB_Structure",
+    "CabinB_Detail",
+    "CabinB_Glass",
+    "CabinB_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    54.35
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    57.4
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "CabinC",
+   "parts": [
+    "CabinC_Structure",
+    "CabinC_Detail",
+    "CabinC_Glass",
+    "CabinC_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    57.6
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    60.65
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "CabinD",
+   "parts": [
+    "CabinD_Structure",
+    "CabinD_Detail",
+    "CabinD_Glass",
+    "CabinD_Rust"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    60.85
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    63.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Lounge",
+   "parts": [
+    "Lounge_Structure",
+    "Lounge_Detail",
+    "Lounge_Glass"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    64.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    3.1500000000000004,
+    75.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Lockers",
+   "parts": [
+    "Lockers_Structure",
+    "Lockers_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    4.1
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    14.4
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Dissection",
+   "parts": [
+    "Dissection_Structure",
+    "Dissection_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    18.6
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    26.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "SpecimenHall",
+   "parts": [
+    "SpecimenHall_Structure",
+    "SpecimenHall_Detail",
+    "SpecimenHall_Glass"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    27.1
+   ],
+   "zoneMax": [
+    9.9,
+    3.1500000000000004,
+    40.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Quarantine",
+   "parts": [
+    "Quarantine_Structure",
+    "Quarantine_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    41.1
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    48.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Medbay",
+   "parts": [
+    "Medbay_Structure",
+    "Medbay_Detail",
+    "Medbay_Glass"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    53.1
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    61.4
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Comms",
+   "parts": [
+    "Comms_Structure",
+    "Comms_Detail",
+    "Comms_Glass",
+    "Comms_Rust"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    70.1
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    75.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "StairsAft",
+   "parts": [
+    "StairsAft_Structure",
+    "StairsAft_Detail",
+    "StairsAft_Glass",
+    "StairsAft_Rust"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    14.6
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    18.4
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      16.5
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "StairsMid",
+   "parts": [
+    "StairsMid_Structure",
+    "StairsMid_Detail",
+    "StairsMid_Glass",
+    "StairsMid_Rust"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    49.1
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    52.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      51.0
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "StairsFore",
+   "parts": [
+    "StairsFore_Structure",
+    "StairsFore_Detail",
+    "StairsFore_Glass",
+    "StairsFore_Rust"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    66.1
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    69.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      68.0
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "LiftLobby",
+   "parts": [
+    "LiftLobby_Structure",
+    "LiftLobby_Detail"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    0.0,
+    27.1
+   ],
+   "zoneMax": [
+    -1.0999999999999996,
+    2.95,
+    35.9
+   ],
+   "archways": [],
+   "opensBelow": true
+  },
+  {
+   "name": "LadderRoom",
+   "parts": [
+    "LadderRoom_Structure",
+    "LadderRoom_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    0.0,
+    61.6
+   ],
+   "zoneMax": [
+    9.9,
+    2.95,
+    65.9
+   ],
+   "archways": [],
+   "opensBelow": true
+  },
+  {
+   "name": "Airlock",
+   "parts": [
+    "Airlock_Structure",
+    "Airlock_Detail",
+    "Airlock_Rust"
+   ],
+   "zoneMin": [
+    -2.9000000000000004,
+    0.0,
+    0.1
+   ],
+   "zoneMax": [
+    2.9000000000000004,
+    2.75,
+    3.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Bridge",
+   "parts": [
+    "Bridge_Structure",
+    "Bridge_Detail",
+    "Bridge_Glass"
+   ],
+   "zoneMin": [
+    -6.899999999999999,
+    0.0,
+    76.1
+   ],
+   "zoneMax": [
+    6.9,
+    3.1500000000000004,
+    88.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Corridor",
+   "parts": [
+    "Corridor_Structure",
+    "Corridor_Detail",
+    "Corridor_Rust",
+    "Signs"
+   ],
+   "zoneMin": [
+    -0.9000000000000004,
+    0.0,
+    4.1
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    2.95,
+    75.9
+   ],
+   "archways": [],
+   "opensBelow": true
+  },
+  {
+   "name": "CargoAirlock",
+   "parts": [
+    "CargoAirlock_Structure",
+    "CargoAirlock_Detail"
+   ],
+   "zoneMin": [
+    -3.9000000000000004,
+    -3.6,
+    0.1
+   ],
+   "zoneMax": [
+    3.9000000000000004,
+    -0.6500000000000001,
+    5.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "PlantFloor",
+   "parts": [
+    "PlantFloor_Structure",
+    "PlantFloor_Detail"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    -3.6,
+    6.1
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -0.6500000000000001,
+    29.7
+   ],
+   "archways": [
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      10.25
+     ]
+    },
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      16.5
+     ]
+    },
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      24.0
+     ]
+    },
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -2.4000000000000004,
+      30.400000000000002
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "Laundry",
+   "parts": [
+    "Laundry_Structure",
+    "Laundry_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    -3.6,
+    6.1
+   ],
+   "zoneMax": [
+    9.9,
+    -0.6500000000000001,
+    14.4
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      10.25
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "WaterReclaim",
+   "parts": [
+    "WaterReclaim_Structure",
+    "WaterReclaim_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    -3.6,
+    18.6
+   ],
+   "zoneMax": [
+    9.9,
+    -0.6500000000000001,
+    34.0
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      24.0
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "LiftVestibule",
+   "parts": [
+    "LiftVestibule_Structure",
+    "LiftVestibule_Detail"
+   ],
+   "zoneMin": [
+    -2.25,
+    -3.6,
+    29.900000000000002
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -0.6500000000000001,
+    34.0
+   ],
+   "archways": [
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -2.4000000000000004,
+      29.2
+     ]
+    },
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -2.4000000000000004,
+      34.7
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "CargoStores",
+   "parts": [
+    "CargoStores_Structure",
+    "CargoStores_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    -3.6,
+    34.2
+   ],
+   "zoneMax": [
+    9.9,
+    -0.6500000000000001,
+    48.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      41.0
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "VentJunction",
+   "parts": [
+    "VentJunction_Structure",
+    "VentJunction_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    -3.6,
+    53.1
+   ],
+   "zoneMax": [
+    9.9,
+    -0.6500000000000001,
+    61.4
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Spares",
+   "parts": [
+    "Spares_Structure",
+    "Spares_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    -3.6,
+    70.1
+   ],
+   "zoneMax": [
+    9.9,
+    -0.6500000000000001,
+    75.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "Freezer",
+   "parts": [
+    "Freezer_Structure",
+    "Freezer_Detail"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    -3.6,
+    55.1
+   ],
+   "zoneMax": [
+    -1.5999999999999996,
+    -0.6500000000000001,
+    65.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "ServerRoom",
+   "parts": [
+    "ServerRoom_Structure",
+    "ServerRoom_Detail"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    -3.6,
+    66.1
+   ],
+   "zoneMax": [
+    -1.5999999999999996,
+    -0.6500000000000001,
+    75.9
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "ShuttleDock",
+   "parts": [
+    "ShuttleDock_Structure",
+    "ShuttleDock_Detail",
+    "ShuttleDock_Glass",
+    "ShuttleDock_Rust"
+   ],
+   "zoneMin": [
+    -5.4,
+    -3.6,
+    76.1
+   ],
+   "zoneMax": [
+    5.4,
+    -0.6500000000000001,
+    85.4
+   ],
+   "archways": [],
+   "opensBelow": false
+  },
+  {
+   "name": "LadderFoot",
+   "parts": [
+    "LadderFoot_Structure",
+    "LadderFoot_Detail"
+   ],
+   "zoneMin": [
+    1.5999999999999996,
+    -3.6,
+    61.6
+   ],
+   "zoneMax": [
+    9.9,
+    -0.6500000000000001,
+    65.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.9000000000000004,
+      -2.4000000000000004,
+      63.75
+     ]
+    }
+   ],
+   "opensBelow": true
+  },
+  {
+   "name": "ColdLine",
+   "parts": [
+    "ColdLine_Structure",
+    "ColdLine_Detail",
+    "SignsDeckB"
+   ],
+   "zoneMin": [
+    -1.4000000000000004,
+    -3.6,
+    55.1
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -0.6500000000000001,
+    75.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      63.75
+     ]
+    },
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      68.0
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "Hold",
+   "parts": [
+    "Hold_Structure",
+    "Hold_Detail",
+    "SignsDeckC"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    -3.6,
+    34.2
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -0.6500000000000001,
+    54.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -2.4000000000000004,
+      33.5
+     ]
+    },
+    {
+     "beyond": [
+      -4.5,
+      -2.4000000000000004,
+      33.5
+     ]
+    },
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      41.0
+     ]
+    },
+    {
+     "beyond": [
+      2.0999999999999996,
+      -2.4000000000000004,
+      51.0
+     ]
+    },
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -6.0,
+      33.5
+     ]
+    },
+    {
+     "beyond": [
+      -4.5,
+      -6.0,
+      33.5
+     ]
+    },
+    {
+     "beyond": [
+      -2.0,
+      -6.0,
+      55.6
+     ]
+    }
+   ],
+   "opensBelow": false,
+   "lowerMin": [
+    -9.899999999999999,
+    -7.2,
+    34.2
+   ],
+   "lowerMax": [
+    1.4000000000000004,
+    -3.95,
+    54.9
+   ]
+  },
+  {
+   "name": "GardenVestibule",
+   "parts": [
+    "GardenVestibule_Structure",
+    "GardenVestibule_Detail"
+   ],
+   "zoneMin": [
+    -2.25,
+    -7.2,
+    29.900000000000002
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -4.25,
+    34.0
+   ],
+   "archways": [
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -6.0,
+      29.2
+     ]
+    },
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -6.0,
+      34.7
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "Garden",
+   "parts": [
+    "Garden_Structure",
+    "Garden_Detail"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    -7.2,
+    12.1
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -4.25,
+    29.7
+   ],
+   "archways": [
+    {
+     "beyond": [
+      -0.40000000000000036,
+      -6.0,
+      30.400000000000002
+     ]
+    }
+   ],
+   "opensBelow": false
+  },
+  {
+   "name": "Reactor",
+   "parts": [
+    "Reactor_Structure",
+    "Reactor_Detail"
+   ],
+   "zoneMin": [
+    -9.899999999999999,
+    -7.2,
+    55.1
+   ],
+   "zoneMax": [
+    5.9,
+    -4.25,
+    67.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      -2.0,
+      -6.0,
+      54.4
+     ]
+    },
+    {
+     "beyond": [
+      0.0,
+      -6.0,
+      68.6
+     ]
+    }
+   ],
+   "opensBelow": true,
+   "lowerMin": [
+    -3.9000000000000004,
+    -9.6,
+    59.6
+   ],
+   "lowerMax": [
+    -0.09999999999999964,
+    -7.55,
+    63.4
+   ]
+  },
+  {
+   "name": "BowCorridor",
+   "parts": [
+    "BowCorridor_Structure",
+    "BowCorridor_Detail"
+   ],
+   "zoneMin": [
+    -1.4000000000000004,
+    -7.2,
+    68.1
+   ],
+   "zoneMax": [
+    1.4000000000000004,
+    -4.25,
+    87.9
+   ],
+   "archways": [
+    {
+     "beyond": [
+      0.0,
+      -6.0,
+      67.4
+     ]
+    }
+   ],
+   "opensBelow": false
+  }
+ ],
+ "hubs": [
+  "Corridor",
+  "ColdLine"
+ ]
+}

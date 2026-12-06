@@ -1,0 +1,246 @@
+Airlock Oxygen Rack
+Airlock Suit Lockers
+BowCorridor Pipes
+Bridge Helm Console
+Bridge Holotable
+Bridge Holotable Blood
+Bridge Monitor Pod
+Bridge Overhead Aft
+Bridge Overhead Port
+Bridge Overhead Starboard
+Bridge Port Console
+Bridge Port Rack
+Bridge Port Wall Lamp
+Bridge Seat Pilot Port
+Bridge Seat Pilot Starboard
+Bridge Seat Station Port Aft
+Bridge Seat Station Port Fore
+Bridge Seat Station Starboard Aft
+Bridge Seat Station Starboard Fore
+Bridge Starboard Console
+Bridge Starboard Rack
+Bridge Starboard Wall Lamp
+Bridge Throttle
+CabinA Bunk
+CabinA Desk
+CabinA Lockers
+CabinB Bunk
+CabinB Desk
+CabinB Lockers
+CabinC Bunk
+CabinC Desk
+CabinC Lockers
+CabinD Bunk
+CabinD Desk
+CabinD Lockers
+CargoAirlock Hatch
+CargoAirlock Sled
+CargoStores Crates 1
+CargoStores Crates 2
+CargoStores Rack 1
+CargoStores Rack 2
+ColdLine Deck Plan B-P3
+ColdLine Frost Pipes
+Comms Cable Reel
+Comms Console
+Comms Rack East
+Comms Rack North
+Comms Seat 1
+Comms Seat 2
+Comms Terminal
+Comms Transmitter
+Corridor Deck Plan A-P1
+Corridor Deck Plan A-P2
+Corridor Deck Plan A-P3
+Dissection Body
+Dissection Instrument Tray
+Dissection Jar Shelf
+Dissection Sink Counter
+Dissection Surgical Lamp
+Dissection Table
+Dissection Terminal
+Freezer Cold
+Freezer Rail 1
+Freezer Rail 2
+Freezer Shelf
+Freezer Swinging Carcass
+Galley Fridge
+Galley Prep Table
+Galley Shelf
+Galley Sink Counter
+Galley Stove Counter
+Galley Wall Cabinets
+Garden Algae Column 1
+Garden Algae Column 2
+Garden Algae Column 3
+Garden Algae Column 4
+Garden Hydro Rack 1
+Garden Hydro Rack 2
+Garden Planter
+Garden Planter Mister 1
+Garden Planter Mister 2
+Garden Potting Bench
+Garden Rack Mister 1
+Garden Rack Mister 2
+Garden Scrubber
+Garden Trellis North
+Garden Trellis South
+GardenVestibule Deck Plan C-P1
+Gym Dumbbell Rack
+Gym Mat
+Gym Punching Bag
+Gym Treadmill 1
+Gym Treadmill 2
+Gym Treadmill 3
+Gym Weight Bench
+Hold Container 1
+Hold Container 2
+Hold Container 3
+Hold Container 4
+Hold Container 5
+Hold Container 6
+Hold Container 7
+Hold Container 8
+Hold Crane Booth
+Hold Deck Plan B-P2
+Hold Deck Plan C-P2
+Hold Gantry
+Hold Lift Call Panel
+Hold Lift Call Panel C
+Hold Sled
+Hold Strobe 1
+Hold Strobe 2
+Hold Strobe 3
+Hold Strobe 4
+Hold Strobe 5
+Hold Strobe 6
+Hold Strobe 7
+Hold Strobe 8
+Hold Work Lamp 1
+Hold Work Lamp 2
+Hold Work Lamp 3
+Hold Work Lamp 4
+Hypersleep Hub
+Hypersleep Pod 1
+Hypersleep Pod 2
+Hypersleep Pod 3
+Hypersleep Pod 4
+Hypersleep Pod 5
+Hypersleep Pod 6
+Laundry Folding Table
+Laundry Overalls
+Laundry Washer 1
+Laundry Washer 2
+Laundry Washer 3
+Laundry Washer 4
+LiftLobby Barrel 1
+LiftLobby Barrel 2
+LiftLobby Barrel 3
+LiftLobby Call Post
+LiftLobby Crate A
+LiftLobby Crate A Top
+LiftLobby Crate B
+LiftLobby Crate C
+Lockers Bench South
+Lockers Bench West
+Lockers South Wall
+Lockers West Wall
+Lounge Armchair East
+Lounge Armchair West
+Lounge Coffee Table 1
+Lounge Coffee Table 2
+Lounge Shelf
+Lounge Sofa 1
+Lounge Sofa 2
+Medbay Bed 1
+Medbay Bed 2
+Medbay Cabinet 1
+Medbay Cabinet 2
+Medbay Drip 1
+Medbay Drip 2
+Medbay Exam Table
+Medbay Instrument Tray
+Medbay Surgical Lamp
+Medbay Terminal
+MessHall Booth 1
+MessHall Booth 2
+MessHall Booth 3
+MessHall Coffee Machine
+MessHall Coffee Machine 1
+MessHall Coffee Machine 2
+MessHall Counter
+MessHall Floor Rings
+MessHall Galley East
+MessHall Galley Trays
+MessHall Galley West
+MessHall Mug Shelf East
+MessHall Mug Shelf West
+MessHall Round Table
+MessHall Screen Unit
+MessHall Table 1
+MessHall Table 2
+MessHall Trays
+PlantFloor Barrels
+PlantFloor Bench 1
+PlantFloor Bench 2
+PlantFloor Deck Plan B-P1
+PlantFloor Pipe Run
+PlantFloor Pump 1
+PlantFloor Pump 2
+PlantFloor Tank 1
+PlantFloor Tank 2
+PlantFloor Tank 3
+PlantFloor Tool Cage
+PlantFloor Tool Shelf
+Quarantine Bed
+Quarantine Blood
+Quarantine Isolation Wall
+Quarantine Observer Chair
+Quarantine Terminal
+Reactor Console
+Reactor Coolant Tank 1
+Reactor Coolant Tank 2
+Reactor Core
+Reactor Pump 1
+Reactor Pump 2
+Reactor Terminal
+Reactor Valves
+Reactor Wall Lamp 1
+Reactor Wall Lamp 2
+Reactor Wall Lamp 3
+ServerRoom Rack Middle 1
+ServerRoom Rack Middle 2
+ServerRoom Rack Middle 3
+ServerRoom Rack Middle 4
+ServerRoom Rack North 1
+ServerRoom Rack North 2
+ServerRoom Rack North 3
+ServerRoom Rack North 4
+ServerRoom Rack South 1
+ServerRoom Rack South 2
+ServerRoom Rack South 3
+ServerRoom Rack South 4
+Showers Basins
+Showers Bench
+Showers Stalls
+Showers Towel Rail
+ShuttleDock Bay Doors
+ShuttleDock Console
+ShuttleDock Shuttle
+ShuttleDock Sled
+Spares Crates
+Spares Shelf 1
+Spares Shelf 2
+SpecimenHall Terminal
+SpecimenHall Tube 01
+SpecimenHall Tube 02
+SpecimenHall Tube 03
+SpecimenHall Tube 04
+SpecimenHall Tube 05
+SpecimenHall Tube 06
+VentJunction Cable Reel
+VentJunction Junction
+WaterReclaim Filters
+WaterReclaim Tank 1
+WaterReclaim Tank 2
+WaterReclaim Valves
