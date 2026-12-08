@@ -16,7 +16,21 @@ Bakery (GPU Lightmapper) is a paid Asset Store package and is not part of this r
 so the ship looks right as it is; the scene's Bakery light components show as missing scripts until Bakery is imported.
 To rebake, import your own copy of Bakery (it installs into `Assets/Bakery` and `Assets/Editor/x64`, both git-ignored
 here). `Assets/Deadweight/Editor/BakerySettingsGuard.cs` then restores the bake settings the scene was baked with; all
-Bakery-dependent editor code is behind `#if BAKERY_INCLUDED`, so the project compiles without it.
+Bakery-dependent editor code is behind `#if BAKERY_INCLUDED`, so the project compiles without it. Bakery needs an
+NVIDIA GPU, and the rebake is started from Bakery's own window, not Unity's Lighting window.
+
+## Where the creatures are
+
+- The creatures players meet live in the scares under `Events/`: `CrawlerEvent` (deck A), `BroodEvent` (deck B) and
+  `BowChaseEvent` (deck C); `PipeBurstEvent` has no creature.
+- The page script `Assets/WebRoot/script.js` switches every scare off when the world loads and plays one for everyone
+  when a player walks into its trigger (`CrawlerTrigger`, `BroodTrigger1`/`BroodTrigger2`, `BowChaseTrigger`). A scare
+  then rests for its cooldown, and a player on another deck neither sees nor hears it. Without this page script
+  running in the world, the triggers do nothing and no creature ever shows.
+- To watch a scare in the editor, enter Play mode and switch its object off and on: its clips and sounds replay
+  from the start.
+- The inactive scene-root `Creatures` object holds one reference copy of each creature for building new scares, and
+  stays off. The specimen tubes only ever show a cocoon, a tail or a hunched mass.
 
 ## Bringing it into another world
 
